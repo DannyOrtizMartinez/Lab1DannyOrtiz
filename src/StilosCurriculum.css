@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8; /* fondo suave */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Contenedor tipo tarjeta */
+body {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Subtítulos */
+h2 {
+    margin-top: 25px;
+    color: #1f4e79;
+    border-left: 5px solid #1f4e79;
+    padding-left: 10px;
+}
+
+/* Párrafos */
+p {
+    margin: 5px 0;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+li::before {
+    content: "- ";
+    color: #1f4e79;
+    font-weight: bold;
+}
